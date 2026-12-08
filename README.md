@@ -18,9 +18,11 @@ activer l'environnement virtuel
 Lancer le main.py depuis VS Code
 ```
 ## Les résultats 
-```
-Niveaux : 2
-     niveau  etablissements  ips_moyen  ips_min  ips_max
-0  collèges             173      110.8     69.1    154.1
-1    lycées             115      112.1     69.6    153.3
-```
+
+| niveau | etablissements | ips_moyen | ips_min | ips_max |
+| :--- | :---: | :---: | :---: | :---: |
+| collèges | 173 | 110.8 | 69.1 | 154.1 |
+| lycées | 115 | 112.1 | 69.6 | 153.3 |
+
+On n'observe pas de différence significative entre les ips des collèges et des lycées. 
+
