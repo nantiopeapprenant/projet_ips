@@ -14,5 +14,6 @@ Installer pandas
 activer l'environnement virtuel 
 ```
 ## Lancer
-```lancer le main.py depuis VS Code
+```
+Lancer le main.py depuis VS Code
 ```
